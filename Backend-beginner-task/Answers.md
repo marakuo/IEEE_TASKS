@@ -23,3 +23,6 @@ HTTP Method: GET => because the browser requests the webpage from the server
 HTTP Status Code: 200 OK => indicates that the request was successfully processed and the requested resource was returned
 
 _______________________________________________________________________________________
+
+## Q 4 Output
+<img width="833" height="324" alt="image" src="https://github.com/user-attachments/assets/47beea2d-546b-41e5-91ff-21a4cdc8f2f6" />
